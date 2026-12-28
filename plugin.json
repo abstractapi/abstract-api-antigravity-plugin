@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "abstract-api",
+  "displayName": "Abstract API: Email, Phone & IP",
+  "version": "1.0.0",
+  "description": "Check email addresses, phone numbers and IP addresses on your own Abstract API plan: deliverability, carrier and line type, location, VPN and risk signals.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Is support@abstractapi.com a deliverable email address? Use Abstract API.",
+    "What carrier and line type is +1 650-253-0000? Use Abstract API.",
+    "Where is the IP address 8.8.8.8, and is it a VPN or hosting address? Use Abstract API."
+  ],
+  "author": {
+    "name": "Abstract API",
+    "email": "support@abstractapi.com",
+    "url": "https://www.abstractapi.com"
+  },
+  "homepage": "https://www.abstractapi.com",
+  "repository": "https://github.com/abstractapi/abstract-api-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "email-validation",
+    "phone-validation",
+    "ip-geolocation",
+    "fraud",
+    "mcp"
+  ]
+}
